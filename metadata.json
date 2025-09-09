@@ -1,0 +1,5 @@
+{
+  "name": "Vexa AI Chatbot",
+  "description": "A responsive and aesthetically pleasing AI chatbot assistant named Vexa, built with React, TypeScript, and the Gemini API. It features a pink theme, smooth animations, and provides fast, streaming responses.",
+  "requestFramePermissions": []
+}
